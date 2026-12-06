@@ -255,16 +255,16 @@
   <rect x="40" y="40" width="10" height="10" class="empty" />
   <rect x="40" y="54" width="10" height="10" class="empty" />
   <rect x="40" y="68" width="10" height="10" class="empty" />
-  <rect x="40" y="82" width="10" height="10" class="empty" />
-  <rect x="40" y="96" width="10" height="10" class="empty" />
-  <rect x="40" y="110" width="10" height="10" class="empty" />
+  <rect x="40" y="82" width="10" height="10" class="lvl1" />
+  <rect x="40" y="96" width="10" height="10" class="lvl1" />
+  <rect x="40" y="110" width="10" height="10" class="lvl2" />
   <rect x="40" y="124" width="10" height="10" class="empty" />
   <rect x="54" y="40" width="10" height="10" class="empty" />
   <rect x="54" y="54" width="10" height="10" class="empty" />
   <rect x="54" y="68" width="10" height="10" class="empty" />
-  <rect x="54" y="82" width="10" height="10" class="lvl1" />
-  <rect x="54" y="96" width="10" height="10" class="lvl1" />
-  <rect x="54" y="110" width="10" height="10" class="lvl2" />
+  <rect x="54" y="82" width="10" height="10" class="empty" />
+  <rect x="54" y="96" width="10" height="10" class="empty" />
+  <rect x="54" y="110" width="10" height="10" class="empty" />
   <rect x="54" y="124" width="10" height="10" class="empty" />
   <rect x="68" y="40" width="10" height="10" class="empty" />
   <rect x="68" y="54" width="10" height="10" class="empty" />
@@ -291,14 +291,14 @@
   <rect x="110" y="54" width="10" height="10" class="empty" />
   <rect x="110" y="68" width="10" height="10" class="empty" />
   <rect x="110" y="82" width="10" height="10" class="empty" />
-  <rect x="110" y="96" width="10" height="10" class="empty" />
+  <rect x="110" y="96" width="10" height="10" class="lvl2" />
   <rect x="110" y="110" width="10" height="10" class="empty" />
   <rect x="110" y="124" width="10" height="10" class="empty" />
   <rect x="124" y="40" width="10" height="10" class="empty" />
   <rect x="124" y="54" width="10" height="10" class="empty" />
   <rect x="124" y="68" width="10" height="10" class="empty" />
   <rect x="124" y="82" width="10" height="10" class="empty" />
-  <rect x="124" y="96" width="10" height="10" class="lvl2" />
+  <rect x="124" y="96" width="10" height="10" class="empty" />
   <rect x="124" y="110" width="10" height="10" class="empty" />
   <rect x="124" y="124" width="10" height="10" class="empty" />
   <rect x="138" y="40" width="10" height="10" class="empty" />
@@ -310,113 +310,113 @@
   <rect x="138" y="124" width="10" height="10" class="empty" />
   <rect x="152" y="40" width="10" height="10" class="empty" />
   <rect x="152" y="54" width="10" height="10" class="empty" />
-  <rect x="152" y="68" width="10" height="10" class="empty" />
+  <rect x="152" y="68" width="10" height="10" class="lvl1" />
   <rect x="152" y="82" width="10" height="10" class="empty" />
   <rect x="152" y="96" width="10" height="10" class="empty" />
   <rect x="152" y="110" width="10" height="10" class="empty" />
   <rect x="152" y="124" width="10" height="10" class="empty" />
   <rect x="166" y="40" width="10" height="10" class="empty" />
   <rect x="166" y="54" width="10" height="10" class="empty" />
-  <rect x="166" y="68" width="10" height="10" class="lvl1" />
+  <rect x="166" y="68" width="10" height="10" class="empty" />
   <rect x="166" y="82" width="10" height="10" class="empty" />
   <rect x="166" y="96" width="10" height="10" class="empty" />
-  <rect x="166" y="110" width="10" height="10" class="empty" />
+  <rect x="166" y="110" width="10" height="10" class="lvl1" />
   <rect x="166" y="124" width="10" height="10" class="empty" />
   <rect x="180" y="40" width="10" height="10" class="empty" />
-  <rect x="180" y="54" width="10" height="10" class="empty" />
+  <rect x="180" y="54" width="10" height="10" class="lvl2" />
   <rect x="180" y="68" width="10" height="10" class="empty" />
   <rect x="180" y="82" width="10" height="10" class="empty" />
   <rect x="180" y="96" width="10" height="10" class="empty" />
-  <rect x="180" y="110" width="10" height="10" class="lvl1" />
+  <rect x="180" y="110" width="10" height="10" class="empty" />
   <rect x="180" y="124" width="10" height="10" class="empty" />
   <rect x="194" y="40" width="10" height="10" class="empty" />
-  <rect x="194" y="54" width="10" height="10" class="lvl2" />
-  <rect x="194" y="68" width="10" height="10" class="empty" />
+  <rect x="194" y="54" width="10" height="10" class="empty" />
+  <rect x="194" y="68" width="10" height="10" class="lvl1" />
   <rect x="194" y="82" width="10" height="10" class="empty" />
-  <rect x="194" y="96" width="10" height="10" class="empty" />
+  <rect x="194" y="96" width="10" height="10" class="lvl2" />
   <rect x="194" y="110" width="10" height="10" class="empty" />
   <rect x="194" y="124" width="10" height="10" class="empty" />
   <rect x="208" y="40" width="10" height="10" class="empty" />
-  <rect x="208" y="54" width="10" height="10" class="empty" />
-  <rect x="208" y="68" width="10" height="10" class="lvl1" />
-  <rect x="208" y="82" width="10" height="10" class="empty" />
-  <rect x="208" y="96" width="10" height="10" class="lvl2" />
-  <rect x="208" y="110" width="10" height="10" class="empty" />
+  <rect x="208" y="54" width="10" height="10" class="lvl1" />
+  <rect x="208" y="68" width="10" height="10" class="lvl2" />
+  <rect x="208" y="82" width="10" height="10" class="lvl1" />
+  <rect x="208" y="96" width="10" height="10" class="empty" />
+  <rect x="208" y="110" width="10" height="10" class="lvl1" />
   <rect x="208" y="124" width="10" height="10" class="empty" />
   <rect x="222" y="40" width="10" height="10" class="empty" />
-  <rect x="222" y="54" width="10" height="10" class="lvl1" />
-  <rect x="222" y="68" width="10" height="10" class="lvl2" />
-  <rect x="222" y="82" width="10" height="10" class="lvl1" />
+  <rect x="222" y="54" width="10" height="10" class="empty" />
+  <rect x="222" y="68" width="10" height="10" class="lvl1" />
+  <rect x="222" y="82" width="10" height="10" class="empty" />
   <rect x="222" y="96" width="10" height="10" class="empty" />
-  <rect x="222" y="110" width="10" height="10" class="lvl1" />
+  <rect x="222" y="110" width="10" height="10" class="empty" />
   <rect x="222" y="124" width="10" height="10" class="empty" />
   <rect x="236" y="40" width="10" height="10" class="empty" />
   <rect x="236" y="54" width="10" height="10" class="empty" />
-  <rect x="236" y="68" width="10" height="10" class="lvl1" />
+  <rect x="236" y="68" width="10" height="10" class="empty" />
   <rect x="236" y="82" width="10" height="10" class="empty" />
   <rect x="236" y="96" width="10" height="10" class="empty" />
   <rect x="236" y="110" width="10" height="10" class="empty" />
   <rect x="236" y="124" width="10" height="10" class="empty" />
   <rect x="250" y="40" width="10" height="10" class="empty" />
   <rect x="250" y="54" width="10" height="10" class="empty" />
-  <rect x="250" y="68" width="10" height="10" class="empty" />
-  <rect x="250" y="82" width="10" height="10" class="empty" />
+  <rect x="250" y="68" width="10" height="10" class="lvl1" />
+  <rect x="250" y="82" width="10" height="10" class="lvl1" />
   <rect x="250" y="96" width="10" height="10" class="empty" />
-  <rect x="250" y="110" width="10" height="10" class="empty" />
+  <rect x="250" y="110" width="10" height="10" class="lvl1" />
   <rect x="250" y="124" width="10" height="10" class="empty" />
   <rect x="264" y="40" width="10" height="10" class="empty" />
   <rect x="264" y="54" width="10" height="10" class="empty" />
-  <rect x="264" y="68" width="10" height="10" class="lvl1" />
-  <rect x="264" y="82" width="10" height="10" class="lvl1" />
+  <rect x="264" y="68" width="10" height="10" class="empty" />
+  <rect x="264" y="82" width="10" height="10" class="empty" />
   <rect x="264" y="96" width="10" height="10" class="empty" />
-  <rect x="264" y="110" width="10" height="10" class="lvl1" />
+  <rect x="264" y="110" width="10" height="10" class="empty" />
   <rect x="264" y="124" width="10" height="10" class="empty" />
   <rect x="278" y="40" width="10" height="10" class="empty" />
   <rect x="278" y="54" width="10" height="10" class="empty" />
-  <rect x="278" y="68" width="10" height="10" class="empty" />
+  <rect x="278" y="68" width="10" height="10" class="lvl1" />
   <rect x="278" y="82" width="10" height="10" class="empty" />
   <rect x="278" y="96" width="10" height="10" class="empty" />
   <rect x="278" y="110" width="10" height="10" class="empty" />
   <rect x="278" y="124" width="10" height="10" class="empty" />
   <rect x="292" y="40" width="10" height="10" class="empty" />
   <rect x="292" y="54" width="10" height="10" class="empty" />
-  <rect x="292" y="68" width="10" height="10" class="lvl1" />
-  <rect x="292" y="82" width="10" height="10" class="empty" />
+  <rect x="292" y="68" width="10" height="10" class="lvl2" />
+  <rect x="292" y="82" width="10" height="10" class="lvl1" />
   <rect x="292" y="96" width="10" height="10" class="empty" />
   <rect x="292" y="110" width="10" height="10" class="empty" />
   <rect x="292" y="124" width="10" height="10" class="empty" />
-  <rect x="306" y="40" width="10" height="10" class="empty" />
+  <rect x="306" y="40" width="10" height="10" class="lvl1" />
   <rect x="306" y="54" width="10" height="10" class="empty" />
-  <rect x="306" y="68" width="10" height="10" class="lvl2" />
-  <rect x="306" y="82" width="10" height="10" class="lvl1" />
+  <rect x="306" y="68" width="10" height="10" class="empty" />
+  <rect x="306" y="82" width="10" height="10" class="empty" />
   <rect x="306" y="96" width="10" height="10" class="empty" />
   <rect x="306" y="110" width="10" height="10" class="empty" />
   <rect x="306" y="124" width="10" height="10" class="empty" />
-  <rect x="320" y="40" width="10" height="10" class="lvl1" />
+  <rect x="320" y="40" width="10" height="10" class="empty" />
   <rect x="320" y="54" width="10" height="10" class="empty" />
   <rect x="320" y="68" width="10" height="10" class="empty" />
-  <rect x="320" y="82" width="10" height="10" class="empty" />
+  <rect x="320" y="82" width="10" height="10" class="lvl1" />
   <rect x="320" y="96" width="10" height="10" class="empty" />
   <rect x="320" y="110" width="10" height="10" class="empty" />
   <rect x="320" y="124" width="10" height="10" class="empty" />
   <rect x="334" y="40" width="10" height="10" class="empty" />
   <rect x="334" y="54" width="10" height="10" class="empty" />
   <rect x="334" y="68" width="10" height="10" class="empty" />
-  <rect x="334" y="82" width="10" height="10" class="lvl1" />
+  <rect x="334" y="82" width="10" height="10" class="empty" />
   <rect x="334" y="96" width="10" height="10" class="empty" />
   <rect x="334" y="110" width="10" height="10" class="empty" />
   <rect x="334" y="124" width="10" height="10" class="empty" />
   <rect x="348" y="40" width="10" height="10" class="empty" />
   <rect x="348" y="54" width="10" height="10" class="empty" />
   <rect x="348" y="68" width="10" height="10" class="empty" />
-  <rect x="348" y="82" width="10" height="10" class="empty" />
+  <rect x="348" y="82" width="10" height="10" class="lvl2" />
   <rect x="348" y="96" width="10" height="10" class="empty" />
   <rect x="348" y="110" width="10" height="10" class="empty" />
   <rect x="348" y="124" width="10" height="10" class="empty" />
   <rect x="362" y="40" width="10" height="10" class="empty" />
   <rect x="362" y="54" width="10" height="10" class="empty" />
   <rect x="362" y="68" width="10" height="10" class="empty" />
-  <rect x="362" y="82" width="10" height="10" class="lvl2" />
+  <rect x="362" y="82" width="10" height="10" class="empty" />
   <rect x="362" y="96" width="10" height="10" class="empty" />
   <rect x="362" y="110" width="10" height="10" class="empty" />
   <rect x="362" y="124" width="10" height="10" class="empty" />
@@ -445,14 +445,14 @@
   <rect x="418" y="54" width="10" height="10" class="empty" />
   <rect x="418" y="68" width="10" height="10" class="empty" />
   <rect x="418" y="82" width="10" height="10" class="empty" />
-  <rect x="418" y="96" width="10" height="10" class="empty" />
+  <rect x="418" y="96" width="10" height="10" class="lvl1" />
   <rect x="418" y="110" width="10" height="10" class="empty" />
   <rect x="418" y="124" width="10" height="10" class="empty" />
   <rect x="432" y="40" width="10" height="10" class="empty" />
   <rect x="432" y="54" width="10" height="10" class="empty" />
   <rect x="432" y="68" width="10" height="10" class="empty" />
   <rect x="432" y="82" width="10" height="10" class="empty" />
-  <rect x="432" y="96" width="10" height="10" class="lvl1" />
+  <rect x="432" y="96" width="10" height="10" class="empty" />
   <rect x="432" y="110" width="10" height="10" class="empty" />
   <rect x="432" y="124" width="10" height="10" class="empty" />
   <rect x="446" y="40" width="10" height="10" class="empty" />
@@ -557,28 +557,28 @@
   <rect x="642" y="54" width="10" height="10" class="empty" />
   <rect x="642" y="68" width="10" height="10" class="empty" />
   <rect x="642" y="82" width="10" height="10" class="empty" />
-  <rect x="642" y="96" width="10" height="10" class="empty" />
+  <rect x="642" y="96" width="10" height="10" class="lvl3" />
   <rect x="642" y="110" width="10" height="10" class="empty" />
   <rect x="642" y="124" width="10" height="10" class="empty" />
   <rect x="656" y="40" width="10" height="10" class="empty" />
-  <rect x="656" y="54" width="10" height="10" class="empty" />
-  <rect x="656" y="68" width="10" height="10" class="empty" />
-  <rect x="656" y="82" width="10" height="10" class="empty" />
-  <rect x="656" y="96" width="10" height="10" class="lvl3" />
+  <rect x="656" y="54" width="10" height="10" class="lvl1" />
+  <rect x="656" y="68" width="10" height="10" class="lvl3" />
+  <rect x="656" y="82" width="10" height="10" class="lvl1" />
+  <rect x="656" y="96" width="10" height="10" class="empty" />
   <rect x="656" y="110" width="10" height="10" class="empty" />
   <rect x="656" y="124" width="10" height="10" class="empty" />
   <rect x="670" y="40" width="10" height="10" class="empty" />
-  <rect x="670" y="54" width="10" height="10" class="lvl1" />
-  <rect x="670" y="68" width="10" height="10" class="lvl3" />
-  <rect x="670" y="82" width="10" height="10" class="lvl1" />
-  <rect x="670" y="96" width="10" height="10" class="empty" />
+  <rect x="670" y="54" width="10" height="10" class="empty" />
+  <rect x="670" y="68" width="10" height="10" class="empty" />
+  <rect x="670" y="82" width="10" height="10" class="lvl4" />
+  <rect x="670" y="96" width="10" height="10" class="lvl4" />
   <rect x="670" y="110" width="10" height="10" class="empty" />
   <rect x="670" y="124" width="10" height="10" class="empty" />
   <rect x="684" y="40" width="10" height="10" class="empty" />
   <rect x="684" y="54" width="10" height="10" class="empty" />
   <rect x="684" y="68" width="10" height="10" class="empty" />
-  <rect x="684" y="82" width="10" height="10" class="lvl4" />
-  <rect x="684" y="96" width="10" height="10" class="lvl4" />
+  <rect x="684" y="82" width="10" height="10" class="empty" />
+  <rect x="684" y="96" width="10" height="10" class="empty" />
   <rect x="684" y="110" width="10" height="10" class="empty" />
   <rect x="684" y="124" width="10" height="10" class="empty" />
   <rect x="698" y="40" width="10" height="10" class="empty" />
@@ -597,14 +597,14 @@
   <rect x="712" y="124" width="10" height="10" class="empty" />
   <rect x="726" y="40" width="10" height="10" class="empty" />
   <rect x="726" y="54" width="10" height="10" class="empty" />
-  <rect x="726" y="68" width="10" height="10" class="empty" />
+  <rect x="726" y="68" width="10" height="10" class="lvl3" />
   <rect x="726" y="82" width="10" height="10" class="empty" />
   <rect x="726" y="96" width="10" height="10" class="empty" />
   <rect x="726" y="110" width="10" height="10" class="empty" />
   <rect x="726" y="124" width="10" height="10" class="empty" />
   <rect x="740" y="40" width="10" height="10" class="empty" />
   <rect x="740" y="54" width="10" height="10" class="empty" />
-  <rect x="740" y="68" width="10" height="10" class="lvl3" />
+  <rect x="740" y="68" width="10" height="10" class="empty" />
   <rect x="740" y="82" width="10" height="10" class="empty" />
   <rect x="740" y="96" width="10" height="10" class="empty" />
   <rect x="740" y="110" width="10" height="10" class="empty" />
@@ -617,58 +617,52 @@
   <rect x="754" y="110" width="10" height="10" class="empty" />
   <rect x="754" y="124" width="10" height="10" class="empty" />
   <rect x="768" y="40" width="10" height="10" class="empty" />
-  <rect x="768" y="54" width="10" height="10" class="empty" />
-  <rect x="768" y="68" width="10" height="10" class="empty" />
-  <rect x="768" y="82" width="10" height="10" class="empty" />
-  <rect x="768" y="96" width="10" height="10" class="empty" />
-  <rect x="768" y="110" width="10" height="10" class="empty" />
-  <rect x="768" y="124" width="10" height="10" class="empty" />
-  <g transform="translate(110, 95)">
+  <g transform="translate(96, 95)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.118;0.148;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.118;0.148;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.102;0.132;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.102;0.132;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(418, 95)">
+  <g transform="translate(404, 95)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.465;0.495;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.465;0.495;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(488, 95)">
+  <g transform="translate(474, 95)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.564;0.594;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.564;0.594;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.548;0.578;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.548;0.578;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(544, 95)">
+  <g transform="translate(530, 95)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.630;0.660;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.630;0.660;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(600, 95)">
+  <g transform="translate(586, 95)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.697;0.727;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.697;0.727;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.680;0.710;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.680;0.710;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(684, 70)">
+  <g transform="translate(670, 70)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.796;0.826;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.796;0.826;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.779;0.809;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.779;0.809;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(684, 84)">
+  <g transform="translate(670, 84)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.796;0.826;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.796;0.826;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.779;0.809;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.779;0.809;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
@@ -678,7 +672,7 @@
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,93; 0,93" keyTimes="0;0.929;0.979;1" dur="20s" repeatCount="indefinite" />
     <polygon points="782,35 797,35 797,45" fill="#00A800" stroke="#000"/>
   </g>
-  <path id="parkour-path" d="M 14 138 L 14 94  Q 27.0 69 40 124 Q 47.0 43 54 68 Q 61.0 43 68 124 L 82 124 L 96 124 Q 103.0 74 110 99 Q 117.0 57 124 82 Q 131.0 57 138 124 L 152 124 Q 159.0 29 166 54 Q 173.0 29 180 96 Q 187.0 15 194 40 Q 201.0 15 208 54 Q 215.0 15 222 40 Q 229.0 15 236 54 Q 243.0 29 250 124 Q 257.0 29 264 54 Q 271.0 29 278 124 Q 285.0 29 292 54 L 306 54 Q 313.0 1 320 26 Q 327.0 1 334 68 Q 341.0 43 348 124 Q 355.0 43 362 68 Q 369.0 43 376 124 L 390 124 L 404 124 Q 411.0 74 418 99 Q 425.0 57 432 82 Q 439.0 57 446 124 L 460 124 L 474 124 Q 481.0 74 488 99 Q 495.0 74 502 124 L 516 124 L 530 124 Q 537.0 74 544 99 Q 551.0 74 558 124 L 572 124 L 586 124 Q 593.0 74 600 99 Q 607.0 74 614 124 L 628 124 L 642 124 Q 649.0 57 656 82 Q 663.0 15 670 40 Q 677.0 15 684 68 Q 691.0 43 698 124 L 712 124 L 726 124 Q 733.0 29 740 54 Q 747.0 29 754 124 L 768 124 Q 778 104 793 40  L 793 124  L 847 124 " fill="none" stroke="none" />
+  <path id="parkour-path" d="M 14 138 L 14 94  Q 27.0 43 40 68 Q 47.0 43 54 124 L 68 124 L 82 124 Q 89.0 74 96 99 Q 103.0 57 110 82 Q 117.0 57 124 124 L 138 124 Q 145.0 29 152 54 Q 159.0 29 166 96 Q 173.0 15 180 40 Q 187.0 15 194 54 Q 201.0 15 208 40 Q 215.0 15 222 54 Q 229.0 29 236 124 Q 243.0 29 250 54 Q 257.0 29 264 124 Q 271.0 29 278 54 L 292 54 Q 299.0 1 306 26 Q 313.0 1 320 68 Q 327.0 43 334 124 Q 341.0 43 348 68 Q 355.0 43 362 124 L 376 124 L 390 124 Q 397.0 74 404 99 Q 411.0 57 418 82 Q 425.0 57 432 124 L 446 124 L 460 124 Q 467.0 74 474 99 Q 481.0 74 488 124 L 502 124 L 516 124 Q 523.0 74 530 99 Q 537.0 74 544 124 L 558 124 L 572 124 Q 579.0 74 586 99 Q 593.0 74 600 124 L 614 124 L 628 124 Q 635.0 57 642 82 Q 649.0 15 656 40 Q 663.0 15 670 68 Q 677.0 43 684 124 L 698 124 L 712 124 Q 719.0 29 726 54 Q 733.0 29 740 124 L 754 124 L 768 124 Q 778 104 793 40  L 793 124  L 847 124 " fill="none" stroke="none" />
   <use href="#mario">
     <animateMotion dur="20s" repeatCount="indefinite"><mpath href="#parkour-path"/></animateMotion>
   </use>
